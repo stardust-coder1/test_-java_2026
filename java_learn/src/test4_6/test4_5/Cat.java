@@ -1,4 +1,4 @@
-package test4_5;
+
 public class Cat implements Animal {
     @Override
     public void eat() {

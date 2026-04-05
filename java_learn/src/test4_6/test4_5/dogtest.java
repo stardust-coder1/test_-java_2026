@@ -1,4 +1,4 @@
-package test4_5;
+
 public class dogtest {
     public static void main(String[] args) {
         System.out.println("=== 这就是多态！ ===");
