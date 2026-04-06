@@ -1,3 +1,7 @@
+import Shape;
+import changfangxing;
+
+package test4_5;
 public class test_1 {
     public static void main(String[] args) {
         int a = 5;
